@@ -8,6 +8,8 @@ any add-on file you use, such as `compose.lan.yaml`), then `docker compose pull 
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-11-29
+
 - Admin Playback Security settings for exact CORS domains and playlist links. Public streams play without a shared key.
 
 - Optional adaptive HLS on each stream, with source passthrough, configurable quality and an optional viewer hostname.
