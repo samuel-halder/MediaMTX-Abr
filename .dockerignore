@@ -5,4 +5,7 @@
 web/node_modules
 web/dist
 web/coverage
+web/**/.env
+web/**/.env.*
+web/**/*.tsbuildinfo
 sidecar/internal/webui/dist

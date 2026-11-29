@@ -1,11 +1,16 @@
 # toolchain caches (./dev) and dev/e2e stack data
 /.cache
 /deploy/.dev/
-# a real deployment's settings and data
-/.env
-/deploy/.env
-/*.zip
+# Local environment files and deployment data
+.env
+.env.*
+!.env.example
 /deploy/data/
+
+# Generated release assets and local logs
+/dist/
+/*.zip
+*.log
 
 node_modules/
 *.tsbuildinfo
