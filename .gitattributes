@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep Bash entry points and sourced settings runnable on Linux.
+*.sh text eol=lf
+/dev text eol=lf
+/deploy/tools.env text eol=lf
